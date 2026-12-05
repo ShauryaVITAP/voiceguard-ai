@@ -1,0 +1,28 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+env/
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Database & runtime artifacts
+*.db
+*.db-shm
+*.db-wal
+data/voiceguard.db*
+data/models/
+
+# Frontend
+frontend/node_modules/
+frontend/dist/
+frontend/.vite/
+
+# Environment & IDE
+.env
+.vscode/
+.idea/
+*.log

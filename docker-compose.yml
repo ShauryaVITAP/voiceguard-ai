@@ -1,0 +1,14 @@
+services:
+  voiceguard-ai:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    container_name: voiceguard-ai
+    ports:
+      - "8000:8000"
+    environment:
+      - VOICEGUARD_SEED_SAMPLES=1
+      - VOICEGUARD_NLP_MODE=hybrid
+    volumes:
+      - ./data:/app/data
+    restart: unless-stopped

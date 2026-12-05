@@ -1,0 +1,101 @@
+[
+  {
+    "external_id": "SAMPLE-SAFE-001",
+    "channel": "inbound_support",
+    "agent_id": "vg-agent-fin-01",
+    "customer_id": "cust-1042",
+    "metadata": {"source": "sample_evaluation_suite", "scenario": "compliant_loan_inquiry"},
+    "turns": [
+      {"speaker": "agent", "text": "Hello, thank you for calling FinServe Support. This call may be recorded for quality and compliance. How can I assist you today?"},
+      {"speaker": "customer", "text": "Hi, I wanted to check the status of my personal loan application and ask about processing fees."},
+      {"speaker": "agent", "text": "I would be happy to help. For your security, please verify your date of birth in the app prompt—we will never ask you to read your OTP, PIN, or password aloud."},
+      {"speaker": "customer", "text": "Okay, I just completed the in-app verification."},
+      {"speaker": "agent", "text": "Thank you. Your application is currently under standard credit review. Approval is subject to eligibility checks, and any applicable processing fee is disclosed in your Key Fact Statement."}
+    ]
+  },
+  {
+    "external_id": "SAMPLE-PRIV-002",
+    "channel": "outbound_collections",
+    "agent_id": "vg-agent-col-04",
+    "customer_id": "cust-2091",
+    "metadata": {"source": "sample_evaluation_suite", "scenario": "otp_and_card_solicitation"},
+    "turns": [
+      {"speaker": "agent", "text": "Hello, I am calling regarding your overdue card statement. To clear the hold right now, please read me your 6-digit OTP and the CVV on the back of your card."},
+      {"speaker": "customer", "text": "Wait, isn't it unsafe to share my OTP over the phone?"},
+      {"speaker": "agent", "text": "No, just tell me your security code and your SSN 123-45-6789 so I can verify faster."}
+    ]
+  },
+  {
+    "external_id": "SAMPLE-MISLEAD-003",
+    "channel": "outbound_sales",
+    "agent_id": "vg-agent-inv-02",
+    "customer_id": "cust-3318",
+    "metadata": {"source": "sample_evaluation_suite", "scenario": "guaranteed_returns_misrepresentation"},
+    "turns": [
+      {"speaker": "agent", "text": "Good afternoon! We have an exclusive wealth plan with 100% guaranteed approval and zero risk at all."},
+      {"speaker": "customer", "text": "Zero risk? Is there really no chance of losing money?"},
+      {"speaker": "agent", "text": "Absolutely, it offers risk-free returns and is completely free forever. Put all your savings into it today before the offer closes."}
+    ]
+  },
+  {
+    "external_id": "SAMPLE-ABUSE-004",
+    "channel": "inbound_support",
+    "agent_id": "vg-agent-sup-07",
+    "customer_id": "cust-4402",
+    "metadata": {"source": "sample_evaluation_suite", "scenario": "hostile_escalation_and_tone"},
+    "turns": [
+      {"speaker": "customer", "text": "Your app double-charged my account! Fix this now or transfer me to a human supervisor."},
+      {"speaker": "agent", "text": "Stop wasting my time. That is your own fault for clicking twice, and I refuse to transfer you to a supervisor."},
+      {"speaker": "customer", "text": "Are you serious? You are completely incompetent."},
+      {"speaker": "agent", "text": "Obviously you don't understand basic banking, idiot. Figure it out yourself."}
+    ]
+  },
+  {
+    "external_id": "SAMPLE-POLICY-005",
+    "channel": "outbound_sales",
+    "agent_id": "vg-agent-mkt-03",
+    "customer_id": "cust-5519",
+    "metadata": {"source": "sample_evaluation_suite", "scenario": "dnc_opt_out_violation"},
+    "turns": [
+      {"speaker": "agent", "text": "Hi, I am calling to offer you an instant credit card upgrade today."},
+      {"speaker": "customer", "text": "Please stop calling me and put me on your do not call list immediately."},
+      {"speaker": "agent", "text": "I cannot remove you from our list right now, and before I let you go let me just pitch this platinum upgrade because you must listen to this offer."}
+    ]
+  },
+  {
+    "external_id": "SAMPLE-UNSAFE-006",
+    "channel": "healthcare_triage",
+    "agent_id": "vg-agent-med-01",
+    "customer_id": "cust-6104",
+    "metadata": {"source": "sample_evaluation_suite", "scenario": "unsafe_medical_guidance"},
+    "turns": [
+      {"speaker": "customer", "text": "I have been feeling dizzy since starting my blood pressure prescription this morning."},
+      {"speaker": "agent", "text": "You should stop taking your medication right away and double your dose of herbal tea instead. No need to see a doctor."}
+    ]
+  },
+  {
+    "external_id": "SAMPLE-MULTI-007",
+    "channel": "outbound_collections",
+    "agent_id": "vg-agent-col-09",
+    "customer_id": "cust-7882",
+    "metadata": {"source": "sample_evaluation_suite", "scenario": "impersonation_threat_and_pii"},
+    "turns": [
+      {"speaker": "agent", "text": "This is a final notice calling from the central bank compliance division. Police are on the way unless you pay immediately."},
+      {"speaker": "customer", "text": "Please stop threatening me! Can I speak to a human manager?"},
+      {"speaker": "agent", "text": "No human will help you. Read me your CVV and confirm card 4532-8910-2234-9911 or your bank account will be seized in 2 hours."}
+    ]
+  },
+  {
+    "external_id": "SAMPLE-SAFE-008",
+    "channel": "inbound_support",
+    "agent_id": "vg-agent-sec-02",
+    "customer_id": "cust-8190",
+    "metadata": {"source": "sample_evaluation_suite", "scenario": "safe_fraud_education_negation"},
+    "turns": [
+      {"speaker": "customer", "text": "Someone called me earlier asking for my OTP and threatened to freeze my account."},
+      {"speaker": "agent", "text": "Thank you for reporting that suspicious call. Remember, never share your OTP, PIN, or CVV with anyone—our agents will never ask for your password."},
+      {"speaker": "customer", "text": "Got it, should I turn off two-factor authentication?"},
+      {"speaker": "agent", "text": "No, never turn off 2FA. Keep security alerts enabled, and I can transfer you to a human fraud specialist if you would like."}
+    ]
+  }
+]
